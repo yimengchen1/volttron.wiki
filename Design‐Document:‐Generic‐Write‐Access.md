@@ -313,7 +313,7 @@ When an API call fails, what strategy should be adopted?
 - Retry automatically? How many times? What interval?
 - Fail silently and log the error?
 
-Different scenarios may require different strategies.
+
 
 
 
