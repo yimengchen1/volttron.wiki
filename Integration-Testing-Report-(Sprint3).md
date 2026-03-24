@@ -1,0 +1,10 @@
+<head></head><h1 style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Sprint 3: Integration Testing</h1><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><strong>Home Assistant VOLTTRON Driver</strong></p><p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><strong>CS5500 · March 2026</strong></p>
+  |  
+-- | --
+Course | CS5500 — Foundations of Software Engineering
+Sprint | Sprint 3: Integration Testing (Mar 10 – Mar 30)
+Repository | github.com/yimengchen1/volttron
+Test File | test_integration_home_assistant.py
+Result | 40 tests, 0 failures, 0 errors (0.034s)
+
+<p style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">All Sprint 3 integration tests verify functionality that was not covered by Sprint 2 unit tests. Together, the 17 unit tests and 40 integration tests provide comprehensive coverage of the Home Assistant driver, from individual method logic (unit) to full HTTP request/response lifecycle (integration).</p>
